@@ -1,0 +1,14 @@
+# Exceeds GitHub's 100 MB per-file hard limit (340 MB archive)
+WhatsApp Unknown*.zip
+
+# Internal scratch / generated working files
+.solution-work/
+*/.yearly-solutions/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*~
