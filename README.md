@@ -2,7 +2,7 @@
 
 Offline-first study archive organizing **6 AKTU B.Tech Semester 3 subjects** with Previous Year Question Papers (PYQs), unit-wise PYQs and solutions, Gateway Classes notes & one-shot video links, and publicly shared MultiAtoms material—all linked from clickable HTML index pages.
 
-> **Quick Start:** Open [`00 START HERE.html`](./00%20START%20HERE.html) or [`Study Resources.html`](./Study%20Resources.html) in any browser, or see [`STARTUP_GUIDE.md`](./STARTUP_GUIDE.md) to run locally and publish to GitHub / GitHub Pages.
+> **Quick Start:** Open [`index.html`](./index.html) (redirects straight to Study Path), or see [`STARTUP_GUIDE.md`](./STARTUP_GUIDE.md) to run locally and publish to GitHub / GitHub Pages.
 
 ---
 
@@ -25,9 +25,10 @@ Each subject folder also includes **Unit-wise PYQs** and **Unit-wise Solutions**
 
 ## Main Entry Points
 
-- **`00 START HERE.html`** — Simple subject-by-subject launcher linking to PYQs, videos, and notes.
-- **`Study Resources.html`** — Complete resource library dashboard (`568 KB`).
-- **`Archive Summary.html`** — Detailed archive overview (`1.4 MB`).
+- **`index.html`** — **Single starting point** (opens Study Path immediately, works on GitHub Pages and `http://127.0.0.1:4174/`).
+- **`Study Resources.html`** — Complete unit-by-unit Study Path (`177` resources).
+- **`Archive Summary.html`** — Searchable full resource library (`1.4 MB`).
+- **`00 START HERE.html`** — Simple plain-HTML folder launcher (fallback).
 - **`00 Archive summary.txt`** — Plain-text inventory summary.
 - **`favicon.svg`** — Browser icon for the local archive pages.
 
