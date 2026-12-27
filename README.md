@@ -1,5 +1,8 @@
 # AKTU Semester 3 Finals — Study Archive
 
+**Live Demo:** https://aktu-sem3-study-archive.vercel.app  
+*(Direct links: [Study Path](https://aktu-sem3-study-archive.vercel.app/) · [Archive Summary](https://aktu-sem3-study-archive.vercel.app/Archive%20Summary.html))*
+
 Offline-first study archive organizing **6 AKTU B.Tech Semester 3 subjects** with Previous Year Question Papers (PYQs), unit-wise PYQs and solutions, Gateway Classes notes & one-shot video links, and publicly shared MultiAtoms material—all linked from clickable HTML index pages.
 
 > **Quick Start:** Open [`index.html`](./index.html) (redirects straight to Study Path), or see [`STARTUP_GUIDE.md`](./STARTUP_GUIDE.md) to run locally and publish to GitHub / GitHub Pages.
